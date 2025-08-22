@@ -1,0 +1,23 @@
+{
+  "username": "class 9 assignment",
+  "habits": [
+    {
+      "type": "Daily",
+      "name": "horse riding",
+      "streak": 1,
+      "last_completed": "2025-08-23"
+    },
+    {
+      "type": "Weekly",
+      "name": "horse ",
+      "streak": 1,
+      "last_completed": [
+        2025,
+        34
+      ]
+    }
+  ],
+  "rewards": {
+    "points": 0
+  }
+}

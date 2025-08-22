@@ -1,0 +1,14 @@
+{
+  "username": "HANIA IMRAN",
+  "habits": [
+    {
+      "type": "Daily",
+      "name": "coding",
+      "streak": 1,
+      "last_completed": "2025-08-23"
+    }
+  ],
+  "rewards": {
+    "points": 120
+  }
+}
